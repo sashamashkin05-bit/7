@@ -1,0 +1,35 @@
+/* Убираем все отступы и делаем фон */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background-color: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+/* Родитель, который центрирует контент */
+.appWrapper {
+  display: flex;
+  justify-content: center; /* по горизонтали */
+  align-items: center;     /* по вертикали */
+  height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Внутренний контейнер */
+.contentCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* центрирует карточку и заголовок */
+  gap: 20px;
+}
+
+/* Заголовок */
+.pageTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+  margin: 0;
+}
